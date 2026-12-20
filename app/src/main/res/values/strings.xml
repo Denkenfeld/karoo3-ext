@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karoo Shifter</string>
+    <string name="gear_name">Virtueller Gang</string>
+    <string name="gear_desc">Aktueller virtueller Gang (1-24) für KICKR CORE</string>
+    <string name="action_shift_up">Gang hoch (+)</string>
+    <string name="action_shift_down">Gang runter (−)</string>
+</resources>
